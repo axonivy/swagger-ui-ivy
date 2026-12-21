@@ -5,7 +5,7 @@
     "security:minimumReleaseAgeNpm"
   ],
   "baseBranchPatterns": [
-    "master",
+    "main",
   ],
   "packageRules": [
     {
